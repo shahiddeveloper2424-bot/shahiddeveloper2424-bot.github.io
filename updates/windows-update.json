@@ -1,17 +1,17 @@
 {
-  "version": "1.1.1",
+  "version": "1.2.0",
   "notes": {
-    "ur": "بکنگ میں گاہک چنتے ہی کس کے لیے کے options آئیں گے اور پرانا ناپ خود خانوں میں آ جائے گا۔",
-    "en": "Booking: choosing a customer now shows For Whom options and auto-fills saved measurements."
+    "ur": "بکنگ میں کس کے لیے (اپنے، والد، بھائی، بیٹا، دوست، کوئی اور) اور لباس چنیں کے chips Android app جیسے — رشتہ چنتے ہی اسی شخص کا ناپ خود آئے گا۔",
+    "en": "Booking For Whom (Self, Father, Brother, Son, Friend, Someone Else) and garment chips exactly like Android — selecting a relation auto-fills that person's measurements."
   },
   "ur": {
-    "url": "darzi-windows-ur-1.1.1.json",
-    "sha256": "95b205b9d3264f8b65237b5e8662aa7a9c9b764489d1794418ea6d9ef021f9c6",
-    "bytes": 115922
+    "url": "darzi-windows-ur-1.2.0.json",
+    "sha256": "cc54e0bb2eddf93f2cd642bf76b4d7344f9100c77bfde013d55a5fd8ea048288",
+    "bytes": 119942
   },
   "en": {
-    "url": "darzi-windows-en-1.1.1.json",
-    "sha256": "c31a5dcc00638e985c3c533a86f8745b1a7edf666aa759fdd4f49db93d926801",
-    "bytes": 115922
+    "url": "darzi-windows-en-1.2.0.json",
+    "sha256": "ac9a2a02fb6573eadce9d991cc3be0efc5bf7917cd2bbc83752ce83f30fbdc80",
+    "bytes": 119942
   }
 }
