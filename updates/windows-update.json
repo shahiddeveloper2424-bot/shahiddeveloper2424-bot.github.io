@@ -1,17 +1,17 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "notes": {
-    "ur": "اب سافٹ ویئر خود اپڈیٹ چیک کرتا ہے۔ نیا ورژن آئے تو ایک بٹن سے اپڈیٹ ہو جائے گا، ڈیٹا محفوظ رہے گا۔",
-    "en": "The software now checks for updates automatically. Update with one button, your data stays safe."
+    "ur": "بکنگ میں گاہک چنتے ہی کس کے لیے کے options آئیں گے اور پرانا ناپ خود خانوں میں آ جائے گا۔",
+    "en": "Booking: choosing a customer now shows For Whom options and auto-fills saved measurements."
   },
   "ur": {
-    "url": "darzi-windows-ur-1.1.0.json",
-    "sha256": "033dff922fbb05e4eb5f9fd1c90b78b2ff1e1549ca0924a7a66aefdb575c3df5",
-    "bytes": 112688
+    "url": "darzi-windows-ur-1.1.1.json",
+    "sha256": "95b205b9d3264f8b65237b5e8662aa7a9c9b764489d1794418ea6d9ef021f9c6",
+    "bytes": 115922
   },
   "en": {
-    "url": "darzi-windows-en-1.1.0.json",
-    "sha256": "11672c69e10858f70fabffd108a08fa3b83dcf8b45727170c9479de6332c2240",
-    "bytes": 112688
+    "url": "darzi-windows-en-1.1.1.json",
+    "sha256": "c31a5dcc00638e985c3c533a86f8745b1a7edf666aa759fdd4f49db93d926801",
+    "bytes": 115922
   }
 }
